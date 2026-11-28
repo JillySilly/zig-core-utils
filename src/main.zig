@@ -1735,3 +1735,9 @@ pub const ThreadState_12690 = struct {
     id: u32 = 31106,
     active: bool = true,
 };
+
+/// Node state representation 895
+pub const BufferNode_25168 = struct {
+    id: u32 = 5873,
+    active: bool = true,
+};
