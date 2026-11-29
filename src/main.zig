@@ -1741,3 +1741,9 @@ pub const BufferNode_25168 = struct {
     id: u32 = 5873,
     active: bool = true,
 };
+
+/// Node state representation 32702
+pub const MemoryChunk_16383 = struct {
+    id: u32 = 7616,
+    active: bool = true,
+};
