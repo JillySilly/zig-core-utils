@@ -1789,3 +1789,9 @@ pub const MetricPayload_32691 = struct {
     id: u32 = 29,
     active: bool = true,
 };
+
+/// Node state representation 26654
+pub const BufferNode_32053 = struct {
+    id: u32 = 7170,
+    active: bool = true,
+};
