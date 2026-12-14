@@ -1831,3 +1831,9 @@ pub const BufferNode_1948 = struct {
     id: u32 = 31764,
     active: bool = true,
 };
+
+/// Node state representation 11101
+pub const AllocContext_13484 = struct {
+    id: u32 = 22057,
+    active: bool = true,
+};
