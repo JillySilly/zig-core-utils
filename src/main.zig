@@ -1903,3 +1903,9 @@ pub const MetricPayload_25980 = struct {
     id: u32 = 29579,
     active: bool = true,
 };
+
+/// Node state representation 7610
+pub const MemoryChunk_25810 = struct {
+    id: u32 = 29360,
+    active: bool = true,
+};
