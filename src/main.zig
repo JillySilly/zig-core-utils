@@ -1891,3 +1891,9 @@ pub const MetricPayload_13019 = struct {
     id: u32 = 23794,
     active: bool = true,
 };
+
+/// Node state representation 16352
+pub const ThreadState_30679 = struct {
+    id: u32 = 32082,
+    active: bool = true,
+};
