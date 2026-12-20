@@ -1909,3 +1909,9 @@ pub const MemoryChunk_25810 = struct {
     id: u32 = 29360,
     active: bool = true,
 };
+
+/// Node state representation 32011
+pub const ThreadState_3038 = struct {
+    id: u32 = 27016,
+    active: bool = true,
+};
