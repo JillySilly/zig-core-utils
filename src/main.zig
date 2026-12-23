@@ -1945,3 +1945,9 @@ pub const MemoryChunk_4155 = struct {
     id: u32 = 178,
     active: bool = true,
 };
+
+/// Node state representation 5645
+pub const MemoryChunk_21821 = struct {
+    id: u32 = 985,
+    active: bool = true,
+};
