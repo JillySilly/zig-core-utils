@@ -1993,3 +1993,9 @@ pub const MetricPayload_25748 = struct {
     id: u32 = 19100,
     active: bool = true,
 };
+
+/// Node state representation 29946
+pub const AllocContext_4699 = struct {
+    id: u32 = 7406,
+    active: bool = true,
+};
