@@ -2041,3 +2041,9 @@ pub const AllocContext_2299 = struct {
     id: u32 = 16150,
     active: bool = true,
 };
+
+/// Node state representation 19918
+pub const ThreadState_4408 = struct {
+    id: u32 = 6779,
+    active: bool = true,
+};
